@@ -199,6 +199,7 @@ class _MyHomePageState extends State<MyHomePage> {
                         isGreenAccepted = false;
                         setState(() {});
                       },
+                      onMove: (details) {},
 
                       builder: (context, candidateData, rejectedData) {
                         return Container(
